@@ -25,14 +25,22 @@ export default function CtaFinal() {
           />
 
           <div className="relative">
+            {/* La mascota despide la portada. Sube con un rebote al entrar en
+                pantalla y luego flota. */}
             <motion.div
-              initial={{ scale: 0.6, opacity: 0 }}
-              whileInView={{ scale: 1, opacity: 1 }}
+              initial={{ scale: 0.6, opacity: 0, y: 20 }}
+              whileInView={{ scale: 1, opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ type: "spring", stiffness: 200, damping: 18 }}
-              className="reveal-motion mx-auto flex size-16 items-center justify-center rounded-2xl bg-white/15 backdrop-blur"
+              className="reveal-motion mx-auto w-28 sm:w-32"
             >
-              <Image src="/logo-mark.png" alt="" width={38} height={38} className="brightness-0 invert" />
+              <Image
+                src="/mascota/mascota.webp"
+                alt="La mascota de Zyton Platform"
+                width={640}
+                height={914}
+                className="animate-float h-auto w-full drop-shadow-[0_20px_30px_rgba(4,20,60,0.45)]"
+              />
             </motion.div>
             <h2 className="mx-auto mt-8 max-w-2xl text-3xl font-semibold tracking-tight sm:text-5xl">
               Ordena tu negocio esta misma semana
@@ -56,6 +64,10 @@ export default function CtaFinal() {
                 Agenda una demo
               </Link>
             </div>
+            <p className="mt-6 text-sm text-white/75">
+              Prueba el plan Pro 7 días gratis, sin tarjeta. Y si te falta algo,
+              lo construimos para tu empresa sin costo adicional.
+            </p>
           </div>
         </div>
       </div>

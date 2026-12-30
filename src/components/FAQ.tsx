@@ -2,14 +2,20 @@ import Reveal from "./Reveal";
 
 const faqs = [
   {
-    question: "¿Qué es Zyton CRM?",
+    question: "¿Qué es Zyton Platform?",
     answer:
-      "Es un CRM que unifica la información de tu negocio en un solo lugar: clientes, pagos, citas, documentos y conversaciones. Arranca con la plantilla de tu sector, se ajusta a cómo ya trabajas y, en el plan A medida, desarrollamos lo que tu proceso necesite dentro del mismo sistema.",
+      "Es una plataforma que unifica la información de tu negocio en un solo lugar: clientes, pagos, citas, documentos y conversaciones. Arranca con la plantilla de tu sector, se ajusta a cómo ya trabajas y, si te falta algo, lo construimos para tu empresa dentro del mismo sistema, sin costo adicional.",
   },
   {
     question: "¿En qué se diferencia de otros CRM?",
     answer:
       "La mayoría te obliga a acomodar tu negocio a su estructura y termina llena de módulos que nadie abre. Aquí eliges qué módulos ves, la ficha del cliente lleva las casillas que tú defines, el CRM va con tu marca y, en el plan Pro, un asistente con IA atiende tu WhatsApp e Instagram.",
+  },
+  {
+    // La misma promesa de `portada/HechoAMedida.tsx` y de /precios.
+    question: "¿Y si el CRM no tiene algo que mi empresa necesita?",
+    answer:
+      "Nos cuentas qué te falta y lo construimos para tu empresa, dentro del mismo CRM y sin costo adicional: va incluido en tu plan. El plan A medida es para otra cosa: operaciones grandes que necesitan un diagnóstico, integraciones con otros sistemas y un acompañamiento dedicado.",
   },
   {
     question: "¿Necesito cambiar mis herramientas actuales?",
@@ -36,10 +42,10 @@ const faqs = [
       "El plan Pro incluye 6.000 respuestas al mes, que alcanzan para el día a día de la mayoría de negocios. El CRM te avisa cuando vas por el 80 %, y si te hacen falta compras un paquete de 1.000 ($20.000) o de 3.000 ($50.000) respuestas extra, válido para ese mes. Si llegas al tope sin comprar más, el asistente deja de contestar y los mensajes le llegan a tu equipo como siempre.",
   },
   {
-    // Se dice en la venta, y no cuando el cliente lo descubre: Zyton CRM no es
+    // Se dice en la venta, y no cuando el cliente lo descubre: Zyton Platform no es
     // un proveedor tecnológico de la DIAN y el recibo del CRM no tiene
     // validez fiscal. Prometerlo a medias sería peor que no ofrecerlo.
-    question: "¿Zyton CRM emite facturas electrónicas ante la DIAN?",
+    question: "¿Zyton Platform emite facturas electrónicas ante la DIAN?",
     answer:
       "No. El CRM genera un comprobante de venta con tu marca y consecutivo propio, que sirve como constancia para el cliente y como control interno, pero no tiene validez fiscal. La factura electrónica la sigues emitiendo con tu facturador o tu contador, y para que eso no sea trabajo doble el CRM te exporta las ventas del mes en un archivo listo para cargar.",
   },

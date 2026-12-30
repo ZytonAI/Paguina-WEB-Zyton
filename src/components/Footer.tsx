@@ -19,7 +19,7 @@ export default function Footer() {
             <div className="flex items-center gap-2">
               <Image src="/logo-mark.png" alt="" width={28} height={28} />
               <span className="font-medium tracking-tight text-foreground">
-                ZYTON <span className="text-accent-strong">CRM</span>
+                ZYTON <span className="text-accent-strong">PLATFORM</span>
               </span>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-muted">
@@ -89,7 +89,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-12 border-t border-border pt-6 text-sm text-muted">
-          © {new Date().getFullYear()} Zyton CRM. Todos los derechos reservados.
+          © {new Date().getFullYear()} Zyton Platform. Todos los derechos reservados.
         </p>
       </div>
     </footer>

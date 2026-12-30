@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Zyton CRM",
-    short_name: "Zyton CRM",
+    name: "Zyton Platform",
+    short_name: "Zyton Platform",
     description:
       "Agencia de automatización con inteligencia artificial en Colombia.",
     start_url: "/",

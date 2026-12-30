@@ -9,7 +9,7 @@ import PlanesPrecios from "@/components/PlanesPrecios";
 export const metadata: Metadata = {
   title: "Precios",
   description:
-    "Planes de Zyton CRM: plan Base desde $300.000 COP al mes, plan Pro con bandeja unificada de WhatsApp e Instagram, respuestas automatizadas y captación desde Meta Ads, y desarrollo a medida para grandes empresas.",
+    "Planes de Zyton Platform: plan Base desde $300.000 COP al mes, plan Pro con bandeja unificada de WhatsApp e Instagram, respuestas automatizadas y captación desde Meta Ads, y desarrollo a medida para grandes empresas.",
   alternates: {
     canonical: "/precios",
   },
@@ -44,7 +44,9 @@ export default function PreciosPage() {
               Precios finales en pesos colombianos. Al elegir un plan te
               pedimos los datos de tu empresa y pasas al pago seguro con Wompi.
               El plan Pro se puede probar 7 días gratis, sin tarjeta: al
-              terminar, la agregas solo si decides seguir.
+              terminar, la agregas solo si decides seguir. Y si a tu CRM le
+              falta algo que tu empresa necesita, lo construimos sin costo
+              adicional.
             </p>
           </div>
         </section>

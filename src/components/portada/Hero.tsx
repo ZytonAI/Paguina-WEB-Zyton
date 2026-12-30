@@ -2,11 +2,11 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
   BellRing,
-  Bot,
   CalendarDays,
   Check,
   LayoutDashboard,
@@ -45,7 +45,7 @@ export default function Hero() {
               <span className="animate-ping-soft absolute inline-flex size-full rounded-full bg-accent" />
               <span className="relative inline-flex size-2 rounded-full bg-accent-strong" />
             </span>
-            CRM con IA para negocios en Colombia
+            Plataforma con IA para negocios en Colombia
           </motion.div>
 
           <motion.h1
@@ -99,7 +99,12 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.5 }}
             className="reveal-motion mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted"
           >
-            {["Con tu marca desde el primer plan", "Plantillas para 14 sectores", "Pago seguro con Wompi"].map(
+            {[
+              "Con tu marca desde el primer plan",
+              "Plantillas para 14 sectores",
+              "Lo que te falte, lo construimos sin costo extra",
+              "Plan Pro gratis 7 días, sin tarjeta",
+            ].map(
               (t) => (
                 <li key={t} className="flex items-center gap-2">
                   <Check size={16} className="text-accent-strong" />
@@ -126,6 +131,21 @@ export default function Hero() {
 function Ilustracion({ paso }: { paso: number }) {
   return (
     <div className="relative mx-auto w-full max-w-[520px]">
+      {/* La mascota se asoma por encima de la ventana, del lado donde no hay
+          nada: a la izquierda están los botones de la ventana y abajo la
+          tarjeta del recordatorio. */}
+      <div className="pointer-events-none absolute -right-2 -top-24 z-10 w-24 sm:-right-8 sm:-top-28 sm:w-32">
+        <div aria-hidden className="absolute inset-x-3 bottom-4 top-10 rounded-full bg-accent/30 blur-2xl" />
+        <Image
+          src="/mascota/mascota.webp"
+          alt="La mascota de Zyton Platform saludando"
+          width={640}
+          height={914}
+          priority
+          className="animate-float relative h-auto w-full drop-shadow-[0_18px_24px_rgba(10,15,26,0.25)]"
+        />
+      </div>
+
       {/* La ventana del CRM */}
       <div className="overflow-hidden rounded-3xl bg-background shadow-[0_30px_80px_-30px_rgba(10,15,26,0.35)] ring-1 ring-border">
         <div className="flex items-center gap-1.5 border-b border-border px-4 py-3">
@@ -233,8 +253,15 @@ function Burbuja({ lado, children }: { lado: "cliente" | "asistente"; children: 
       className={`flex max-w-[85%] flex-col gap-1 ${esAsistente ? "self-end items-end" : "self-start"}`}
     >
       {esAsistente && (
-        <span className="flex items-center gap-1 text-[10px] font-medium text-accent-strong">
-          <Bot size={12} /> Asistente
+        <span className="flex items-center gap-1.5 text-[10px] font-medium text-accent-strong">
+          <Image
+            src="/mascota/mascota-cara.webp"
+            alt=""
+            width={18}
+            height={18}
+            className="rounded-full bg-accent/10 ring-1 ring-accent/30"
+          />
+          Asistente
         </span>
       )}
       <div

@@ -10,6 +10,7 @@ import MarcaBlanca from "@/components/portada/MarcaBlanca";
 import Automatizaciones from "@/components/portada/Automatizaciones";
 import Conexiones from "@/components/portada/Conexiones";
 import Comparativa from "@/components/portada/Comparativa";
+import HechoAMedida from "@/components/portada/HechoAMedida";
 import Privacidad from "@/components/portada/Privacidad";
 import CtaFinal from "@/components/portada/CtaFinal";
 
@@ -27,6 +28,7 @@ export default function Home() {
         <Automatizaciones />
         <Conexiones />
         <Comparativa />
+        <HechoAMedida />
         <Privacidad />
 
         <section id="faq" className="scroll-mt-24 pb-24 sm:pb-32">

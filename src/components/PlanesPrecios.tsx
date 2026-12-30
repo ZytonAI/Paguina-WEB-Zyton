@@ -60,6 +60,7 @@ const plans: Plan[] = [
       "Plantillas a elección",
       "Mensajes fijos automatizados por WhatsApp y/o correo",
       "Acompañamiento en la implementación",
+      "¿Te falta una función? La construimos para tu empresa sin costo adicional",
       "Actualizaciones incluidas: cada mejora llega a todos los planes",
     ],
     // Checklist de planes, B-nota: en Base no hay bandeja. Se dice aquí y no

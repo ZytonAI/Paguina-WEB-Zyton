@@ -68,11 +68,11 @@ export default async function BlogPostPage({
     datePublished: post.date,
     author: {
       "@type": "Organization",
-      name: "Zyton CRM",
+      name: "Zyton Platform",
     },
     publisher: {
       "@type": "Organization",
-      name: "Zyton CRM",
+      name: "Zyton Platform",
       logo: `${siteUrl}/logo.png`,
     },
     mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,

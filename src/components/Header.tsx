@@ -25,11 +25,11 @@ export default function Header() {
         <Link href="/" className="flex shrink-0 items-center gap-2">
           <Image src="/logo-mark.png" alt="" width={32} height={32} priority />
           <span className="text-lg font-semibold tracking-tight">
-            ZYTON <span className="text-accent-strong">CRM</span>
+            ZYTON <span className="text-accent-strong">PLATFORM</span>
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-8 text-sm lg:flex">
+        <nav className="hidden items-center gap-8 text-sm xl:flex">
           {links.map((link) => {
             const active = pathname === link.href;
             return (
@@ -51,14 +51,14 @@ export default function Header() {
 
         <div className="flex items-center gap-3">
           <nav
-            className="hidden items-center gap-3 lg:flex"
+            className="hidden items-center gap-3 xl:flex"
             aria-label="Redes sociales"
           >
             <a
               href="https://www.instagram.com/zytonai/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Instagram de Zyton CRM"
+              aria-label="Instagram de Zyton Platform"
               className="text-muted transition-colors hover:text-foreground"
             >
               <InstagramIcon className="h-5 w-5" />
@@ -67,14 +67,14 @@ export default function Header() {
               href="https://www.linkedin.com/company/zyton-ai/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="LinkedIn de Zyton CRM"
+              aria-label="LinkedIn de Zyton Platform"
               className="text-muted transition-colors hover:text-foreground"
             >
               <LinkedinIcon className="h-5 w-5" />
             </a>
           </nav>
 
-          <CrmLoginButton className="hidden rounded-full border border-border px-5 py-2 text-sm font-medium text-foreground transition-colors hover:border-accent-strong hover:text-accent-strong lg:block" />
+          <CrmLoginButton className="hidden rounded-full border border-border px-5 py-2 text-sm font-medium text-foreground transition-colors hover:border-accent-strong hover:text-accent-strong xl:block" />
 
           <Link
             href="/contacto"
@@ -88,7 +88,7 @@ export default function Header() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Cerrar menú" : "Abrir menú"}
             aria-expanded={open}
-            className="rounded-lg p-2 text-foreground transition-colors hover:bg-surface lg:hidden"
+            className="rounded-lg p-2 text-foreground transition-colors hover:bg-surface xl:hidden"
           >
             {open ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -96,7 +96,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-border bg-background lg:hidden">
+        <div className="border-t border-border bg-background xl:hidden">
           <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-6 py-4 sm:px-10 lg:px-16">
             {links.map((link) => {
               const active = pathname === link.href;
@@ -131,7 +131,7 @@ export default function Header() {
                   href="https://www.instagram.com/zytonai/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Instagram de Zyton CRM"
+                  aria-label="Instagram de Zyton Platform"
                   className="text-muted transition-colors hover:text-foreground"
                 >
                   <InstagramIcon className="h-5 w-5" />
@@ -140,7 +140,7 @@ export default function Header() {
                   href="https://www.linkedin.com/company/zyton-ai/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="LinkedIn de Zyton CRM"
+                  aria-label="LinkedIn de Zyton Platform"
                   className="text-muted transition-colors hover:text-foreground"
                 >
                   <LinkedinIcon className="h-5 w-5" />
